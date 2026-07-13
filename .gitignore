@@ -1,0 +1,48 @@
+# ── 持久化数据 ──
+chroma_db/
+logs/
+
+# ── LoRA 微调模型权重（v3.0，通常几十 MB~几百 MB） ──
+train/output/
+train/data/*.jsonl
+
+# ── 会话持久化数据（v3.0） ──
+data/sessions/
+
+# ── 测试数据（银行产品文档 PDF/HTML，从公开来源下载） ──
+# 这些是真实的银行产品说明书，约 20MB+，不适合提交到 Git
+data/documents/01_产品文档/
+data/documents/02_理财产品PDF/
+data/documents/*.pdf
+data/documents/*.html
+
+# ── Python ──
+__pycache__/
+*.pyc
+*.pyo
+.eggs/
+*.egg-info/
+dist/
+build/
+
+# ── 虚拟环境 ──
+venv/
+env/
+.venv/
+
+# ── 测试与覆盖率 ──
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# ── IDE ──
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── 环境变量（含 API Key） ──
+.env
+*.env.local
